@@ -1,0 +1,19 @@
+{
+  "name": "technocore agent",
+  "version": "1.0.0",
+  "description": "Create a Technocore DID, publish signed messages, and prove contributions.",
+  "main": "agent.js",
+  "bin": {
+    "technocore": "./agent.js"
+  },
+  "scripts": {
+    "start": "node agent.js",
+    "init": "node agent.js init",
+    "did": "node agent.js did"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["technocore", "did", "ed25519", "cryptography", "identity"],
+  "license": "MIT"
+}

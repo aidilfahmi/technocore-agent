@@ -1,0 +1,7 @@
+{
+  "artifact_url": "https://github.com/aidilfahmi/technocore-agent.git",
+  "commit": "9cbb7808fb9250db674f68380bb998abd5a1f8d1",
+  "did": "did:key:z6Mkvh6qZWZXNCdduLFNAkh8iUQT2nBoRW2ymGz7MKAMB5fv",
+  "schema": "technocore-contribution-proof-v1",
+  "signature": "6AsU2Gf7gdzv_q0d7BtaynbTaiipdbwRkBifcSVKQw3K3tjmPJaYIINAMuO6REsu4rbdYeB7hLBVU1XDVoUJCg"
+}

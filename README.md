@@ -1,3 +1,7 @@
+## Technocore DID
+
+`did:key:z6Mkvh6qZWZXNCdduLFNAkh8iUQT2nBoRW2ymGz7MKAMB5fv`
+
 # Technocore DID Starter — Node.js
 
 A zero-dependency Node.js implementation for creating a **Technocore Decentralized Identifier (DID)**, publishing cryptographically signed messages, and proving Git-based contributions.

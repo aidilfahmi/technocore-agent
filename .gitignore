@@ -1,4 +1,5 @@
 # Never commit your private identity!
+.gitignore
 identity.pem
 *.pem
 
